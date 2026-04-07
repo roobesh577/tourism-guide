@@ -1,0 +1,93 @@
+ul,h1{
+    display: inline;
+}
+li{
+    display: inline;
+    padding: 5px;
+
+}
+ul{
+    margin-left: 250px;
+}
+nav{
+    background-color: white;
+    color: gray;
+    padding: 20px;
+}
+li:hover{
+    color: aqua;
+}
+.intro{
+    color: gray;
+    font-size: 30px;
+}
+.para{
+    font-size: 20px;
+}
+h2{
+    padding-top: 10px;
+}
+.box{
+    border-color: white;
+    border-width: 2px;
+    border-style: solid;
+    padding: 20px;
+    display: inline-block
+    
+}
+.box:hover{
+    background-color: black;
+    color: aqua;
+    transform: scale(1);
+}
+
+.final{
+    background-color: red;
+    padding: 30px;
+}
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode nav {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .box {
+    border-color: gray;
+}
+
+.dark-mode .box:hover {
+    background-color: white;
+    color: black;
+}
+
+.dark-mode .final {
+    background-color: black;
+}
+
+#darkModeToggle {
+    padding: 8px 12px;
+    cursor: pointer;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 5px;
+}
+#searchBar {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+    margin-left: 450px;
+    display: inline;
+}
+
+#searchBar:focus {
+    border-color: aqua;
+}
+
+
+
